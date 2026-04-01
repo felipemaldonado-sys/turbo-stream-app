@@ -1,0 +1,26 @@
+{
+  "cameras": {
+    "4a16cbe4fd4f402a": {
+      "id": "4a16cbe4fd4f402a",
+      "name": "Demo — Big Buck Bunny (HLS)",
+      "sourceUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "isActive": true,
+      "order": 0,
+      "description": "Stream de prueba HLS (Vercel: datos por defecto desde cameras.seed.json).",
+      "streamType": "hls",
+      "createdAt": "2026-04-01T03:44:12.428Z",
+      "updatedAt": "2026-04-01T03:44:12.428Z"
+    },
+    "02184acc448a139f": {
+      "id": "02184acc448a139f",
+      "name": "Ejemplo inactivo",
+      "sourceUrl": "https://example.com/stream.m3u8",
+      "isActive": false,
+      "order": 1,
+      "description": "No visible en el visor público.",
+      "streamType": "hls",
+      "createdAt": "2026-04-01T03:44:12.428Z",
+      "updatedAt": "2026-04-01T03:44:12.428Z"
+    }
+  }
+}
